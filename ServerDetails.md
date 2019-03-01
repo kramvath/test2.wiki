@@ -1,4 +1,5 @@
-## Production
+**Production**
+
 |Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----| 
  |SQLAnSQLBnSQLServerAnSQLServerBnVSSQL01nVSSQL02|	 VSDB01|	 MSSQL02|	|	10.10.15.34|	1433|	Main Cluster (SQLA & SQLB)|	Yes|	Yes|	48 vCPUn226 GB RAMnWindows Server 2012 R2|	Microsoft SQL Server 2014 - 12.0.4100.1 (X64) nnEnterprise Edition Core-based Licensing (64-bit) on Windows NT 6.3 <X64> (Build 9600 )|
