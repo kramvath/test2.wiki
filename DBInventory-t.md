@@ -1,3 +1,7 @@
-## Database Inventory
-Col1 col2 col3
-1    2    3
+--Pre-connection Info
+
+|DATABASE_LINK| OLD_SESSION | NEW_SESSION|
+|-------------|:-----------:| ----------:|
+|PD3MAIN_A6_DBLNK  |1,792|1,336|456|
+
+
