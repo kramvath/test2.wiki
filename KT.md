@@ -1,3 +1,8 @@
+##Crazy codes
+* represents  asterisk
+- represents minus
++ represents plus
+
 https://help.github.com/en/articles/organizing-information-with-tables
 
 Colons can be used to align columns.
