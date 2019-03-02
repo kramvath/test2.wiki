@@ -1,3 +1,5 @@
+
+***
 **Production**
 
 |Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
@@ -14,3 +16,13 @@
  |SQLMS02|	 SQLMS02|	|	|	10.10.15.48|	1433|	For Acquisitions|	No|	Yes|	8 vCPUn64 GB RAMnWindows Server 2012R2|	Microsoft SQL Server 2014 - 12.0.4213.0 (X64) nnEnterprise Edition Core-based Licensing (64-bit) on Windows NT 6.3 <X64> (Build 9600 ) (Hypervisor)|
  |SQLETL01|	 SQLETL01|	|	|	10.10.12.24|	1433|	|	No|	Yes|	4 vCPUn64 GB RAMnWindows Server 2012R2|	Microsoft SQL Server 2014 - 12.0.4100.1 (X64) nnEnterprise Edition (64-bit) on Windows NT 6.3 <X64> (Build 9600 ) (Hypervisor)|
  |SQLXpressfeed01|	 SQLXpressfeed01|	|	|	10.10.15.42|	1433|	For CAPIQ S&P Expressfeed loader staged data|	No|	Yes|	|	Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64) Aug 22 2017 17449 Copyright (C) 2017 Microsoft Corporation Enterprise Edition Core-based Licensing (64-bit) on ) (Hypervisor)|
+
+***
+
+***
+
+***
+
+***
+
+***
