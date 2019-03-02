@@ -57,3 +57,11 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#horizontal
 
 
 $-b \pm \sqrt{b^2 - 4ac} \over 2a$
+
+
+```SQL script
+// All the code you will ever need
+select * from emp
+GO
+```
+require 'redcarpet'
