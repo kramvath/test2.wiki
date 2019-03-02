@@ -1,3 +1,5 @@
+https://help.github.com/en/articles/organizing-information-with-tables
+
 Colons can be used to align columns.
 
 | Tables        | Are           | Cool  |
@@ -64,4 +66,32 @@ $-b \pm \sqrt{b^2 - 4ac} \over 2a$
 select * from emp
 GO
 ```
-require 'redcarpet'
+require `redcarpet`
+
+## Quoting code
+You can call out code or a command within a sentence with single backticks. The text within the backticks will not be formatted.
+
+Use `git status` to list all new or modified files that haven't yet been committed.
+
+Rendered inline code block
+
+To format code or text into its own distinct block, use triple backticks.
+
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
+##Lists
+You can make an unordered list by preceding one or more lines of text with - or *.
+
+- George Washington
+- John Adams
+- Thomas Jefferson
+
+To order your list, precede each line with a number.
+
+1. James Madison
+2. James Monroe
+3. John Quincy Adams
