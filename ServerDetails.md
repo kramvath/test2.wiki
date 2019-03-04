@@ -1,6 +1,4 @@
-
-***
-**Production**
+## Production Server Details
 
 |Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----| 
@@ -16,3 +14,25 @@
  |SQLMS02|	 SQLMS02|	|	|	10.10.15.48|	1433|	For Acquisitions|	No|	Yes|	8 vCPUn64 GB RAMnWindows Server 2012R2|	Microsoft SQL Server 2014 - 12.0.4213.0 (X64) |
  |SQLETL01|	 SQLETL01|	|	|	10.10.12.24|	1433|	|	No|	Yes|	4 vCPUn64 GB RAMnWindows Server 2012R2|	Microsoft SQL Server 2014 - 12.0.4100.1 (X64) |
  |SQLXpressfeed01|	 SQLXpressfeed01|	|	|	10.10.15.42|	1433|	For CAPIQ S&P Expressfeed loader staged data|	No|	Yes|	|	Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64) |
+
+## Staging Server Details
+
+|Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----| 
+|SQLStageAnSQLStageB	|SGSQL01	|	|	|10.10.15.65	|1433	|	|No	|Yes	|8 vCPUn64 GB Ram	"|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)		 |"
+|SQLStageE	|SGSQL07	|	|	|10.10.15.76	|1433	|	|No	|Yes	|2 vCPUn16 GB Ram	|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)       |
+|SGSQLREPL01n(Decomissioned 10/2017)	|SGSQLREPL01nDWSQLSTAGEA	|	|	|10.10.15.69	|1604	|	|No	|Yes	|2 vCPUn2 GB Ram	|Microsoft SQL Server 2012 (SP1) - 11.0.3153.0 (X64) |
+|SGSQLUTL01n*De-activated*	|SGSQLUTL01	|	|	|10.10.15.68	|1433	|	|No	|Yes	|N/A	|Microsoft SQL Server 2012 (SP1) - 11.0.3153.0 (X64) |
+
+## Dev Server Details
+
+|Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----| 
+|SQLDEVA	|DEVSQL01	|	|	|10.10.32.88	|1433	|	|No	|Yes	|2 vCPUn4 GB Ram	 |Microsoft SQL Server 2014 - 12.0.4100.1 (X64) |
+|SQLDEVB	|DEVSQL02	|	|	|10.10.32.85	|1604	|	|No	|Yes	|2 vCPUn4 GB Ram	 |Microsoft SQL Server 2012 - 11.0.2100.60 (X64) |
+|SQLDEVCn*Unable to connect	|DEVSQL03	|	|	|	|	|	|	|	|	
+|SQLDEVE	|DEVSQL04	|	|	|10.10.32.87	|1604	|	|No	|Yes	|2 vCPUn4 GB Ram	 |Microsoft SQL Server 2014 - 12.0.4100.1 (X64) |
+|DEVSQLREPL01nDWSQLDEVAn(Decomissioned 10/2017)	|DEVSQLREPL01	|	|	|10.10.32.83	|1604	|	|No	|Yes	|2 vCPUn4 GB Ram	 |Microsoft SQL Server 2012 - 11.0.2100.60 (X64)|
+|UNexsys03	|UNexsys03	|	|	|10.10.12.140	|1433	 |For use by new outbound call system only.nStand alone system due to application 'requiring' sys admin access.|	|No	|Yes	|	 |Microsoft SQL Server 2014 - 12.0.2000.8 (X64) |
+|DEVSQLMS01	|DEVSQLMS01	|	|	|10.10.15.43	|1433	|	|No	|Yes	|2 VCPUn8 GB Ram	 |Microsoft SQL Server 2014 - 12.0.4213.0 (X64)|
+|DEVSQLMS02	|DEVSQLMS02	|	|	|10.10.15.44	|1433	|	|No	|Yes	|2 VCPUn8 GB Ram	 |Microsoft SQL Server 2014 - 12.0.4213.0 (X64) |
