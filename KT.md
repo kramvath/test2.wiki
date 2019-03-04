@@ -1,3 +1,19 @@
+## EMOJI
+
+You can add emoji to your writing by typing :EMOJICODE:.
+
+@Krishna :+1: This PR looks great - it's ready to merge! :shipit:
+
+
+## Strikethrough
+
+Any word wrapped with two tildes (like ~~this~~) will appear crossed out.
+
+Images UPLOAD
+
+![GitHub Logo](/images/logo.png)
+Format: ![Alt Text](url)
+
 Looks like `we 'are having cleanup job'`
 
 ##Crazy codes
