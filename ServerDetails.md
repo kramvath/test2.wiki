@@ -24,6 +24,20 @@
 |SGSQLREPL01n(Decomissioned 10/2017)	|SGSQLREPL01nDWSQLSTAGEA	|	|	|10.10.15.69	|1604	|	|No	|Yes	|2 vCPUn2 GB Ram	|Microsoft SQL Server 2012 (SP1) - 11.0.3153.0 (X64) |
 |SGSQLUTL01n*De-activated*	|SGSQLUTL01	|	|	|10.10.15.68	|1433	|	|No	|Yes	|N/A	|Microsoft SQL Server 2012 (SP1) - 11.0.3153.0 (X64) |
 
+## Test Server Details
+
+|Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----| 
+|SQLTEAnSQLTEBnTESSQL02n**Decommissioned 8/29/2017**	|TESQL01	|	|	|10.10.14.54	|1433	|	|No	|Yes	|8 vCPUn32 GB Ram	|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)   |
+|SQLTEEn**Decommissioned 8/29/2017**	|TESQL07	|	|	|10.10.14.57	|1433	|	|No	|Yes	|2 cCPUn16 Gb Ram	|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)   |
+|TESQLREPL01n(Decomissioned 10/2017)	|TESQLREPL01	|	|	|10.10.14.58	|1604	|	|No	|Yes	|2 vCPUn3 GB Ram	|Microsoft SQL Server 2012 - 11.0.2100.60 (X64)  |
+|TEDWSQL01n** Decommissioned**	|TEDWSQL01	|	|	|10..10.14.60	|1604	|	|No	|Yes	|	|Microsoft SQL Server 2012 (SP1) - 11.0.3460.0 ) |
+|TESQLDW01	|TESQLDW01	|	|	|10.10.14.51	|1433	|	|No	|Yes	|16 vCPUn96 GB Ram	|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)   |
+|TEADVENTSQL01n*Unable to connect	|TEADVENTSQL01	|	|	|10.10.12.139	|	|	|	|	|	|                                                |
+|SQLTEDn*Unable to connect	|TESQL04	|	|	|	|	|	|	|	|	|                                                |
+|TESQLETL01n(Decomissioned 10/2017)	|TESQLETL01	|	|	|10.10.12.26	|1433	|	|No	|Yes	|4 vCPUn32 GB Ram	|Microsoft SQL Server 2014 - 12.0.4100.1 (X64)   |
+
+
 ## Dev Server Details
 
 |Alias|	 Instance|Node1|Node2|IP Address|Port|	 Comments|	 Clustered?|	 VM?|	 Server Basic Spec|Version|
